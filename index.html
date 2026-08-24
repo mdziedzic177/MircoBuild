@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MircoBuild | Building • Renovation • Maintenance</title>
+<meta name="description" content="MircoBuild building, renovation and maintenance services. Request a free quote.">
+<style>
+:root{--gold:#c9a24a;--dark:#101010;--cream:#f5f5f2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;background:var(--dark);color:#fff;line-height:1.6}
+.container{width:min(1100px,92%);margin:auto}header{position:fixed;top:0;left:0;right:0;z-index:10;background:#101010ee;border-bottom:1px solid #292929}
+.nav{height:92px;display:flex;align-items:center;justify-content:space-between}.logo{display:flex;align-items:center}.logo img{height:84px;width:auto;display:block}
+nav{display:flex;gap:24px;font-size:14px}a{color:inherit;text-decoration:none}nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#111;padding:12px 21px;border:0;border-radius:4px;font-weight:700;cursor:pointer}
+.hero{min-height:100vh;display:flex;align-items:center;background:linear-gradient(90deg,#000d,#0006),url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1800&q=85") center/cover}
+.hero-content{padding-top:70px;max-width:700px}.kicker{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:13px;font-weight:bold}
+h1{font-size:clamp(44px,7vw,76px);line-height:1.03;margin:12px 0 20px}h1 span{color:var(--gold)}.hero p{font-size:19px;color:#ddd}
+.buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.outline{padding:11px 20px;border:1px solid #aaa;border-radius:4px;font-weight:bold}
+section{padding:85px 0}.services,.quote{background:var(--cream);color:#111}.title{text-align:center;margin-bottom:40px}h2{font-size:38px;margin:5px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;padding:28px;border:1px solid #ddd;border-radius:8px}.icon{font-size:32px}.card h3{margin:8px 0}.card p{color:#555}
+.about{background:#151515}.about-grid,.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about p,.contact p{color:#ccc}.about-box{border-left:4px solid var(--gold);padding-left:24px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}.stat{background:#202020;padding:18px;text-align:center}.stat strong{display:block;color:var(--gold);font-size:28px}
+.form{max-width:760px;margin:auto;background:#fff;padding:30px;border-radius:9px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}label{display:block;font-size:13px;font-weight:bold;margin-bottom:5px}input,select,textarea{width:100%;padding:12px;border:1px solid #ccc;border-radius:4px;font:inherit}textarea{min-height:130px;resize:vertical}.full{grid-column:1/-1}.form button{width:100%;margin-top:18px}
+.contact{background:#111}footer{border-top:1px solid #292929;padding:25px 0;color:#999;font-size:13px}
+@media(max-width:800px){nav{display:none}.grid,.about-grid,.contact-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}.stats{grid-template-columns:1fr 1fr}section{padding:65px 0}h2{font-size:31px}.logo img{height:62px}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="logo" href="#"><img src="assets/mircobuild-logo.png" alt="MircoBuild - Building, Renovation, Maintenance"></a>
+<nav><a href="#services">Services</a><a href="#about">About</a><a href="#quote">Free Quote</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#quote">Get a Quote</a>
+</div></header>
+
+<section class="hero"><div class="container hero-content">
+<div class="kicker">Professional Building Services</div>
+<h1>Built right.<br><span>Built to last.</span></h1>
+<p>Reliable building, renovation and maintenance services for homes and properties.</p>
+<div class="buttons"><a class="btn" href="#quote">Request a Free Quote</a><a class="outline" href="#services">Our Services</a></div>
+</div></section>
+
+<section id="services" class="services"><div class="container">
+<div class="title"><div class="kicker">What we do</div><h2>Our Services</h2></div>
+<div class="grid">
+<div class="card"><div class="icon">🏠</div><h3>Renovations</h3><p>Complete home renovation work, from individual rooms to larger property improvements.</p></div>
+<div class="card"><div class="icon">🔨</div><h3>Building & Construction</h3><p>Construction, alterations, plastering, repairs and general building work.</p></div>
+<div class="card"><div class="icon">🛠️</div><h3>Maintenance</h3><p>Practical property maintenance and repair solutions to keep your home in great condition.</p></div>
+</div></div></section>
+
+<section id="about" class="about"><div class="container about-grid">
+<div><div class="kicker">About MircoBuild</div><h2>Quality workmanship you can trust.</h2><p>We focus on dependable workmanship, clear communication and attention to detail.</p><p>From bathroom renovations and repairs to wider building work, we can help from the first conversation through to completion.</p></div>
+<div class="about-box"><h3>Why choose MircoBuild?</h3><p>✓ Professional and reliable service</p><p>✓ Clear, honest quotations</p><p>✓ Attention to detail</p><p>✓ Residential building and renovation</p><div class="stats"><div class="stat"><strong>20+</strong>Years experience</div><div class="stat"><strong>100%</strong>Commitment</div><div class="stat"><strong>1</strong>Point of contact</div></div></div>
+</div></section>
+
+<section id="quote" class="quote"><div class="container">
+<div class="title"><div class="kicker">Start your project</div><h2>Request a Free Quote</h2></div>
+<form class="form" action="https://formspree.io/f/xgawdnjl" method="POST">
+<div class="form-grid">
+<div><label>Name</label><input name="name" required></div><div><label>Email</label><input type="email" name="email" required></div>
+<div><label>Phone</label><input name="phone"></div><div><label>Service</label><select name="service"><option>Renovation</option><option>Building & Construction</option><option>Maintenance & Repairs</option><option>Bathroom Renovation</option><option>Other</option></select></div>
+<div class="full"><label>Tell us about your project</label><textarea name="message" required></textarea></div>
+</div><input type="hidden" name="_subject" value="New MircoBuild Quote Request"><button class="btn" type="submit">Send Quote Request</button>
+</form></div></section>
+
+<section id="contact" class="contact"><div class="container contact-grid"><div><div class="kicker">Contact</div><h2>Let's talk about your project.</h2></div><div><p><strong>MircoBuild</strong></p><p>Building • Renovation • Maintenance</p><p>📧 Use the quote form above.</p><p>📍 Bedford & surrounding areas</p></div></div></section>
+<footer><div class="container">© 2026 MircoBuild. All rights reserved.</div></footer>
+</body></html>
